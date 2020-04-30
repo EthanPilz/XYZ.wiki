@@ -1,1 +1,1 @@
-Welcome to the XYZ wiki!
+# Welcome to the XYZ wiki!
