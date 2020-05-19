@@ -23,3 +23,5 @@
 - /xyza clear (player) - Clear effects on specified player. Don't specify a player for it to clear your effects.
 
 - /xyza blind (player) - A toggle command which will blind the specified player. Use again to remove blindness.
+
+- /xyza portals (lock/unlock) - Enable/Disable portal travel for all members of the server.
