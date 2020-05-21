@@ -24,4 +24,8 @@
 
 - /xyza blind (player) - A toggle command which will blind the specified player. Use again to remove blindness.
 
-- /xyza portals (lock/unlock) - Enable/Disable portal travel for all members of the server.
+- /xyza portal (lock/unlock) - Enable/Disable portal travel for all members of the server.
+
+- /xyza lockdown - A toggle command which will disable joining the server and movement for anyone without admin perms.
+
+- /xyza players - Open an inventory GUI of all online players with information about each.
