@@ -7,6 +7,8 @@ Admin commands are executed with the prefix argument /xyza
 
 - /xyz cross (/xyz c) - Displays the XYZ coordinates of the block in your crosshair, with extra information such as light level and material type.
 
-- /xyz chunk - Displays the current chunk XZ coordinates of the player.
+- /xyz chunk - Displays the current chunk XYZ coordinates of the player.
+
+- /xyz share (player) - Send your location and world to the supplied player.
 
 
