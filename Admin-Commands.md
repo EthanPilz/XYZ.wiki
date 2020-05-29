@@ -31,3 +31,5 @@
 - /xyza players - Open an inventory GUI of all online players with information about each.
 
 - /xyza world (world) - Show information on the supplied world.
+
+- /xyza home (player) - Teleport to the supplied player's home.
