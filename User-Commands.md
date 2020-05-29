@@ -11,4 +11,8 @@ Admin commands are executed with the prefix argument /xyza
 
 - /xyz share (player) - Send your location and world to the supplied player.
 
+- /xyz sethome - Set a home to teleport to later. If a home already exists, it will be overwritten.
+
+- /xyz home - Teleport to the home you set.
+
 
