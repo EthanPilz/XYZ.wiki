@@ -28,7 +28,7 @@
 
 - /xyza lockdown - A toggle command which will disable joining the server and movement for anyone without admin perms.
 
-- /xyza players - Open an inventory GUI of all online players with information about each.
+- /xyza players - Open an inventory GUI of all online players with information about each. Click on the head to teleport.
 
 - /xyza world (world) - Show information on the supplied world.
 
